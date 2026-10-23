@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  🏆 <strong>Competidora de Teste de Software</strong> na WorldSkills Brasil
+  🏆 <strong>Competidora de #11 - Teste de Software</strong> na WorldSkills Brasil
 </p>
 
 <p align="center">
