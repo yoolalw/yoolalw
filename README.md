@@ -9,7 +9,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/WorldSkills-Brazil-9FD3FF?style=for-the-badge&logo=worldhealthorganization&logoColor=white" />
+  <img src="https://img.shields.io/badge/WorldSkills-Brazil-9FD3FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Skill-Software%20Testing-9FD3FF?style=for-the-badge&logo=checkmarx&logoColor=white" />
   <img src="https://img.shields.io/badge/Focus-Quality%20Assurance-9FD3FF?style=for-the-badge&logo=testinglibrary&logoColor=white" />
 </p>
