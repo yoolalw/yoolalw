@@ -63,6 +63,7 @@
   <img src="https://img.shields.io/badge/Competition-WorldSkills%20Brazil-9FD3FF?style=for-the-badge&logo=worldhealthorganization&logoColor=white" />
   <img src="https://img.shields.io/badge/Skill%20%2311-Software%20Testing-9FD3FF?style=for-the-badge&logo=testinglibrary&logoColor=white" />
 </p>
+
 ## 📊 GitHub Statistics
 
 <p align="center">
