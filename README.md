@@ -34,11 +34,10 @@
 
 ### Test Automation & QA
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-9FD3FF?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Pytest-9FD3FF?style=for-the-badge&logo=pytest&logoColor=white" />
   <img src="https://img.shields.io/badge/Selenium-9FD3FF?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Appium-9FD3FF?style=for-the-badge&logo=appium&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-9FD3FF?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Apache%20JMeter-9FD3FF?style=for-the-badge&logo=apachejmeter&logoColor=white" />
 </p>
