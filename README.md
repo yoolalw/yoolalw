@@ -19,14 +19,6 @@
 </p>
 
 <p align="center">
-  I'm passionate about Software Quality Assurance, test automation, and backend development.
-  <br />
-  I enjoy investigating software behavior, finding defects, validating APIs, and building reliable test solutions.
-  <br />
-  My journey combines technical problem-solving, continuous learning, and the pursuit of software excellence through <strong>WorldSkills Brazil, Skill #11 - Software Testing</strong>.
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=9FD3FF&height=3&section=header" width="100%" />
 </p>
 
