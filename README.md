@@ -31,13 +31,6 @@
   <img src="https://img.shields.io/badge/Mobile%20Testing-9FD3FF?style=for-the-badge&logo=android&logoColor=white" />
 </p>
 
-- 🔍 Functional and exploratory testing
-- 📝 Test case design and test documentation
-- 🔗 REST API testing and response validation
-- 🤖 Web and mobile test automation
-- 📊 Test reports, evidence collection, and defect analysis
-- 🛠️ Backend validation and software reliability
-
 ## 🛠️ Tech Stack
 
 ### Test Automation & QA
