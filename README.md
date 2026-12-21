@@ -28,7 +28,6 @@
   <img src="https://img.shields.io/badge/Manual%20Testing-9FD3FF?style=for-the-badge&logo=checkmarx&logoColor=white" />
   <img src="https://img.shields.io/badge/API%20Testing-9FD3FF?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Test%20Automation-9FD3FF?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mobile%20Testing-9FD3FF?style=for-the-badge&logo=android&logoColor=white" />
 </p>
 
 ## 🛠️ Tech Stack
@@ -42,19 +41,6 @@
   <img src="https://img.shields.io/badge/Appium-9FD3FF?style=for-the-badge&logo=appium&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-9FD3FF?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Apache%20JMeter-9FD3FF?style=for-the-badge&logo=apachejmeter&logoColor=white" />
-</p>
-
-### Development & Databases
-
-<p>
-  <img src="https://img.shields.io/badge/Java-9FD3FF?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-9FD3FF?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-9FD3FF?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-9FD3FF?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-9FD3FF?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-9FD3FF?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-9FD3FF?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-9FD3FF?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ## 🏆 WorldSkills Brazil
