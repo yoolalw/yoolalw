@@ -63,19 +63,6 @@
   <img src="https://img.shields.io/badge/Competition-WorldSkills%20Brazil-9FD3FF?style=for-the-badge&logo=worldhealthorganization&logoColor=white" />
   <img src="https://img.shields.io/badge/Skill%20%2311-Software%20Testing-9FD3FF?style=for-the-badge&logo=testinglibrary&logoColor=white" />
 </p>
-
-As a competitor in **Skill #11 - Software Testing**, I focus on developing practical skills in software quality, systematic testing, and technical problem-solving.
-
-My training involves applying testing techniques, automating test scenarios, validating application behavior, and documenting results with clear evidence.
-
-## 📚 Currently Learning
-
-- 🧪 Advanced software testing techniques
-- 🤖 Test automation with Selenium, Appium, and Pytest
-- 🔗 API testing with Postman
-- ⚡ Performance testing with Apache JMeter
-- 📊 Test reporting and quality assurance best practices
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -83,26 +70,7 @@ My training involves applying testing techniques, automating test scenarios, val
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoolalw&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=539FEF&text_color=4B5563&langs_count=8" alt="Most used programming languages" />
 </p>
 
-## 🧩 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/yoolalw">
-    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-9FD3FF?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-I'm continuously building and improving projects related to software testing, API validation, and automated testing.
-
 Feel free to explore my repositories to see my progress, practical experiments, and testing projects.
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=9FD3FF&height=100&section=footer" width="100%" />
-</p>
 
 <h3 align="center">💙 Thanks for visiting my profile!</h3>
 
-<p align="center">
-  <i>Building quality into every test, one scenario at a time.</i>
-</p>
